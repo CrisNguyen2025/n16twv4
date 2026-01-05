@@ -1,0 +1,48 @@
+{
+  "About": {
+    "description1": "I'm a passionate Frontend Developer with over 5 years of experience in building modern web applications. I specialize in React ecosystem, focusing on performance, accessibility, and user experience.",
+    "description2": "When I'm not coding, you can find me exploring new technologies, contributing to open source, or enjoying a good cup of coffee.",
+    "profileImage": "Profile Image",
+    "title": "About Me"
+  },
+  "Contact": {
+    "description": "Have a project in mind or just want to say hi? Send me a message!",
+    "emailPlaceholder": "Email",
+    "messagePlaceholder": "Message",
+    "messageSent": "Message Sent!",
+    "namePlaceholder": "Name",
+    "sendMessage": "Send Message",
+    "sending": "Sending...",
+    "title": "Get in Touch"
+  },
+  "Experience": {
+    "description": "My professional journey and career milestones.",
+    "title": "Work Experience"
+  },
+  "Hero": {
+    "description": "I build accessible, pixel-perfect, responsive, and performant web experiences. Passionate about clean code and user-centric design.",
+    "downloadCv": "Download CV",
+    "status": "Available for work",
+    "title": "Frontend Developer & UI/UX Enthusiast",
+    "viewProjects": "View Projects"
+  },
+  "Navbar": {
+    "about": "About",
+    "contact": "Contact",
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "toggleTheme": "Toggle theme"
+  },
+  "Projects": {
+    "code": "Code",
+    "demo": "Demo",
+    "description": "A selection of projects I've worked on recently.",
+    "projectImage": "Project Image",
+    "title": "Featured Projects"
+  },
+  "Skills": {
+    "description": "The tools and technologies I use to bring ideas to life.",
+    "title": "Skills & Technologies"
+  }
+}

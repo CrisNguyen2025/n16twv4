@@ -1,0 +1,131 @@
+@import "tailwindcss";
+@import "./pallete.css";
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+
+  --animate-accordion-down: accordion-down 0.2s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+
+  @keyframes accordion-down {
+    from {
+      height: 0;
+    }
+    to {
+      height: var(--radix-accordion-content-height);
+    }
+  }
+  @keyframes accordion-up {
+    from {
+      height: var(--radix-accordion-content-height);
+    }
+    to {
+      height: 0;
+    }
+  }
+}
+
+:root {
+  --background: var(--gray-white);
+  --foreground: var(--gray-950);
+
+  --card: var(--gray-white);
+  --card-foreground: var(--gray-950);
+
+  --popover: var(--gray-white);
+  --popover-foreground: var(--gray-950);
+
+  --primary: var(--primary-600);
+  --primary-foreground: var(--gray-white);
+
+  --secondary: var(--gray-100);
+  --secondary-foreground: var(--gray-900);
+
+  --muted: var(--gray-100);
+  --muted-foreground: var(--gray-500);
+
+  --accent: var(--gray-100);
+  --accent-foreground: var(--gray-900);
+
+  --destructive: var(--error-500);
+  --destructive-foreground: var(--gray-white);
+
+  --border: var(--gray-200);
+  --input: var(--gray-200);
+  --ring: var(--primary-600);
+
+  --radius: 0.5rem;
+}
+
+.dark {
+  --background: var(--gray-950);
+  --foreground: var(--gray-50);
+
+  --card: var(--gray-950);
+  --card-foreground: var(--gray-50);
+
+  --popover: var(--gray-950);
+  --popover-foreground: var(--gray-50);
+
+  --primary: var(--primary-500);
+  --primary-foreground: var(--gray-white);
+
+  --secondary: var(--gray-800);
+  --secondary-foreground: var(--gray-50);
+
+  --muted: var(--gray-800);
+  --muted-foreground: var(--gray-400);
+
+  --accent: var(--gray-800);
+  --accent-foreground: var(--gray-50);
+
+  --destructive: var(--error-900);
+  --destructive-foreground: var(--gray-50);
+
+  --border: var(--gray-800);
+  --input: var(--gray-800);
+  --ring: var(--gray-300);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}

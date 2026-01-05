@@ -1,0 +1,48 @@
+{
+  "About": {
+    "description1": "Tôi là một Lập trình viên Frontend đầy nhiệt huyết với hơn 5 năm kinh nghiệm xây dựng các ứng dụng web hiện đại. Tôi chuyên về hệ sinh thái React, tập trung vào hiệu suất, khả năng truy cập và trải nghiệm người dùng.",
+    "description2": "Khi không viết code, bạn có thể thấy tôi khám phá các công nghệ mới, đóng góp cho mã nguồn mở hoặc thưởng thức một tách cà phê ngon.",
+    "profileImage": "Ảnh đại diện",
+    "title": "Về tôi"
+  },
+  "Contact": {
+    "description": "Bạn có dự án trong đầu hoặc chỉ muốn gửi lời chào? Hãy gửi tin nhắn cho tôi!",
+    "emailPlaceholder": "Email",
+    "messagePlaceholder": "Tin nhắn",
+    "messageSent": "Đã gửi tin nhắn!",
+    "namePlaceholder": "Tên",
+    "sendMessage": "Gửi tin nhắn",
+    "sending": "Đang gửi...",
+    "title": "Liên hệ"
+  },
+  "Experience": {
+    "description": "Hành trình chuyên nghiệp và các cột mốc sự nghiệp của tôi.",
+    "title": "Kinh nghiệm làm việc"
+  },
+  "Hero": {
+    "description": "Tôi xây dựng các trải nghiệm web dễ truy cập, hoàn hảo từng pixel, phản hồi nhanh và hiệu suất cao. Đam mê mã sạch và thiết kế lấy người dùng làm trung tâm.",
+    "downloadCv": "Tải CV",
+    "status": "Sẵn sàng làm việc",
+    "title": "Lập trình viên Frontend & Đam mê UI/UX",
+    "viewProjects": "Xem dự án"
+  },
+  "Navbar": {
+    "about": "Giới thiệu",
+    "contact": "Liên hệ",
+    "experience": "Kinh nghiệm",
+    "projects": "Dự án",
+    "skills": "Kỹ năng",
+    "toggleTheme": "Đổi giao diện"
+  },
+  "Projects": {
+    "code": "Mã nguồn",
+    "demo": "Demo",
+    "description": "Một số dự án tôi đã thực hiện gần đây.",
+    "projectImage": "Ảnh dự án",
+    "title": "Dự án nổi bật"
+  },
+  "Skills": {
+    "description": "Các công cụ và công nghệ tôi sử dụng để hiện thực hóa ý tưởng.",
+    "title": "Kỹ năng & Công nghệ"
+  }
+}

@@ -1,0 +1,116 @@
+:root {
+  /* Gray */
+  --gray-50: #f7f7f7;
+  --gray-100: #f0f0f1;
+  --gray-200: #ececed;
+  --gray-300: #cecfd2;
+  --gray-400: #94979c;
+  --gray-500: #85888e;
+  --gray-600: #61656c;
+  --gray-700: #373a41;
+  --gray-800: #22262f;
+  --gray-900: #13161b;
+  --gray-950: #0c0e12;
+  --gray-white: #ffffff;
+  --gray-black: #000000;
+
+  /* Primary (Brazil brand) */
+  --primary-50: #f0fcf3;
+  --primary-100: #cffbd3;
+  --primary-200: #a0f7b1;
+  --primary-300: #6ee892;
+  --primary-400: #47d17e;
+  --primary-500: #16b364;
+  --primary-600: #109962;
+  --primary-700: #076754;
+  --primary-800: #055a49;
+  --primary-900: #025149;
+  --primary-950: #004740;
+
+  /* Success */
+  --success-50: #ecfdf3;
+  --success-100: #dcfae6;
+  --success-200: #a9efc5;
+  --success-300: #75e0a7;
+  --success-400: #47cd89;
+  --success-500: #17b26a;
+  --success-600: #079455;
+  --success-700: #067647;
+  --success-800: #085d3a;
+  --success-900: #074d31;
+  --success-950: #053321;
+  --success-main: #55b938;
+
+  /* Warning */
+  --warning-50: #fffaeb;
+  --warning-100: #fef0c7;
+  --warning-200: #fedf89;
+  --warning-300: #fec84b;
+  --warning-400: #fdb022;
+  --warning-500: #f79009;
+  --warning-600: #dc6803;
+  --warning-700: #b54708;
+  --warning-800: #93370d;
+  --warning-900: #7a2e0e;
+  --warning-950: #4e1d09;
+
+  /* Error */
+  --error-50: #fef3f2;
+  --error-100: #fee4e2;
+  --error-200: #fecdca;
+  --error-300: #fda29b;
+  --error-400: #f97066;
+  --error-500: #f04438;
+  --error-600: #d92d20;
+  --error-700: #b42318;
+  --error-800: #912018;
+  --error-900: #7a271a;
+  --error-950: #55160c;
+
+  /* Information */
+  --information-50: #eff8ff;
+  --information-100: #d1e9ff;
+  --information-200: #b2ddff;
+  --information-300: #84caff;
+  --information-400: #53b1fd;
+  --information-500: #2e90fa;
+  --information-600: #1570ef;
+  --information-700: #175cd3;
+  --information-800: #1849a9;
+  --information-900: #194185;
+  --information-950: #102a56;
+
+  /* Other */
+  --other-50: #f9f5ff;
+  --other-100: #f4ebff;
+  --other-200: #e9d7fe;
+  --other-300: #d6bbfb;
+  --other-400: #b692f6;
+  --other-500: #9e77ed;
+  --other-600: #7f56d9;
+  --other-700: #6941c6;
+  --other-800: #53389e;
+  --other-900: #42307d;
+  --other-950: #2c1c5f;
+
+  --other-500-10: #9e77ed10;
+  --other-500-20: #9e77ed20;
+  --other-500-50: #9e77ed50;
+
+  /* inverse */
+  --inverse-light: #ffffff;
+  --inverse-dark: #000000;
+
+  /* === CMS PRIMARY SCALE === */
+  --cms-50: #eff4ff;
+  --cms-100: #d1e0ff;
+  --cms-200: #b2ccff;
+  --cms-300: #84adff;
+  --cms-400: #528bff;
+  --cms-500: #2970ff;
+  --cms-600: #155eef;
+  --cms-700: #004eeb;
+  --cms-800: #0040c1;
+  --cms-900: #00359e;
+  --cms-950: #002266;
+}
